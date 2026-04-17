@@ -1,188 +1,170 @@
 <!DOCTYPE html>
-
-<html lang="en">
+<html lang="sq">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luxury Hotel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel 1 Maji - Luxury</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- Bootstrap -->
+<style>
+body {font-family: 'Segoe UI', sans-serif; background:#f5f5f5;}
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+  height: 100vh;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
 
-  <style>
-    body { font-family: Arial; }
+.hero h1 {font-size:60px; font-weight:bold;}
 
-    .hero {
-      background: url('https://images.unsplash.com/photo-1501117716987-c8e1ecb2102b') center/cover no-repeat;
-      height: 90vh;
-      color: white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
+.section {padding:60px 0;}
 
-    .hero h1 {
-      font-size: 60px;
-      font-weight: bold;
-    }
+.card img {height:220px; object-fit:cover;}
 
-    .card img {
-      height: 200px;
-      object-fit: cover;
-    }
+/* Chatbot */
+.chatbot {
+ position:fixed;
+ bottom:20px;
+ right:20px;
+ width:320px;
+ background:white;
+ border-radius:15px;
+ box-shadow:0 0 20px rgba(0,0,0,0.3);
+ overflow:hidden;
+}
 
-    /* Chatbot */
-    .chatbot {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      width: 300px;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      overflow: hidden;
-    }
+.chat-header {
+ background:#0d6efd;
+ color:white;
+ padding:12px;
+ font-weight:bold;
+}
 
-    .chat-header {
-      background: #0d6efd;
-      color: white;
-      padding: 10px;
-      font-weight: bold;
-    }
+.chat-body {
+ height:250px;
+ overflow-y:auto;
+ padding:10px;
+ font-size:14px;
+}
 
-    .chat-body {
-      height: 220px;
-      overflow-y: auto;
-      padding: 10px;
-      font-size: 14px;
-    }
+.chat-input {display:flex; border-top:1px solid #ddd;}
+.chat-input input {flex:1; border:none; padding:10px;}
+.chat-input button {border:none; background:#0d6efd; color:white; padding:10px;}
 
-    .chat-input {
-      display: flex;
-      border-top: 1px solid #ddd;
-    }
+.bot {color:blue;}
+.user {color:black;}
 
-    .chat-input input {
-      flex: 1;
-      border: none;
-      padding: 10px;
-    }
-
-    .chat-input button {
-      border: none;
-      background: #0d6efd;
-      color: white;
-      padding: 10px 15px;
-    }
-  </style>
-
+</style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-
-<nav class="navbar navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand">Luxury Hotel</a>
-  </div>
-</nav>
-
 <!-- HERO -->
-
-<section class="hero">
+<div class="hero">
   <div>
-    <h1>Welcome to Luxury Hotel</h1>
-    <p>Experience comfort & elegance</p>
+    <h1>Hotel Luksoz</h1>
+    <p>Qëndrim perfekt në zemër të qytetit</p>
   </div>
-</section>
+</div>
+
+<!-- ABOUT -->
+<div class="container section">
+  <h2 class="text-center">Rreth Hotelit</h2>
+  <p class="text-center">Hoteli ynë ofron komoditet maksimal, WiFi falas, parking dhe shërbim 24/7.</p>
+</div>
 
 <!-- ROOMS -->
-
-<div class="container my-5">
-  <h2 class="text-center mb-4">Our Rooms</h2>
+<div class="container section">
+  <h2 class="text-center">Dhomat</h2>
   <div class="row">
-
-```
-<div class="col-md-4">
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
-    <div class="card-body">
-      <h5>Deluxe Room</h5>
-      <p>$120 / night</p>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+        <div class="card-body">
+          <h5>Dhoma Standarde</h5>
+          <p>€50 / natë</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808">
+        <div class="card-body">
+          <h5>Suite</h5>
+          <p>€90 / natë</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+        <div class="card-body">
+          <h5>Luxury Suite</h5>
+          <p>€150 / natë</p>
+        </div>
+      </div>
     </div>
   </div>
 </div>
 
-<div class="col-md-4">
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808">
-    <div class="card-body">
-      <h5>Suite</h5>
-      <p>$200 / night</p>
-    </div>
-  </div>
-</div>
-
-<div class="col-md-4">
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
-    <div class="card-body">
-      <h5>Luxury Suite</h5>
-      <p>$350 / night</p>
-    </div>
-  </div>
-</div>
-```
-
-  </div>
+<!-- CONTACT -->
+<div class="container section text-center">
+  <h2>Kontakt</h2>
+  <p>Email: info@hotel.com</p>
+  <p>Tel: +355 69 000 0000</p>
 </div>
 
 <!-- CHATBOT -->
-
 <div class="chatbot">
-  <div class="chat-header">Hotel Assistant 🤖</div>
+  <div class="chat-header">Asistenti i Hotelit 🤖</div>
   <div class="chat-body" id="chatBody">
-    <div><b>Bot:</b> Hello! How can I help you?</div>
+    <div class="bot">Përshëndetje! Si mund t'ju ndihmoj?</div>
   </div>
   <div class="chat-input">
-    <input type="text" id="userInput" placeholder="Ask something...">
-    <button onclick="sendMessage()">Send</button>
+    <input type="text" id="userInput" placeholder="Shkruaj...">
+    <button onclick="sendMessage()">Dërgo</button>
   </div>
 </div>
 
 <script>
-function sendMessage() {
-  let input = document.getElementById('userInput').value;
-  let chatBody = document.getElementById('chatBody');
+function sendMessage(){
+ let input=document.getElementById('userInput').value;
+ let chat=document.getElementById('chatBody');
 
-  if(input.trim() === "") return;
+ if(input.trim()==="") return;
 
-  chatBody.innerHTML += `<div><b>You:</b> ${input}</div>`;
+ chat.innerHTML+=`<div class='user'><b>Ju:</b> ${input}</div>`;
 
-  let text = input.toLowerCase();
-  let response = "Sorry, I didn't understand.";
+ let txt=input.toLowerCase();
+ let res="Më fal, nuk e kuptova.";
 
-  if (text.includes("price") || text.includes("cost")) {
-    response = "Rooms start from $120 per night.";
-  } else if (text.includes("location")) {
-    response = "We are located in the city center.";
-  } else if (text.includes("wifi")) {
-    response = "Yes, we offer free high-speed WiFi.";
-  } else if (text.includes("parking")) {
-    response = "Yes, free parking is available.";
-  } else if (text.includes("book")) {
-    response = "You can book directly from our website!";
-  } else if (text.includes("hello") || text.includes("hi")) {
-    response = "Hello! Welcome to Luxury Hotel 😊";
-  }
+ if(txt.includes("cmim")||txt.includes("price")){
+  res="Çmimet fillojnë nga 50€ për natë.";
+ }
+ else if(txt.includes("wifi")){
+  res="Po, kemi WiFi falas në të gjitha dhomat.";
+ }
+ else if(txt.includes("parking")){
+  res="Po, parking falas për klientët.";
+ }
+ else if(txt.includes("rezervim")||txt.includes("book")){
+  res="Mund të bëni rezervim duke na telefonuar ose online.";
+ }
+ else if(txt.includes("orari")){
+  res="Check-in: 14:00, Check-out: 11:00.";
+ }
+ else if(txt.includes("pershendetje")||txt.includes("hi")){
+  res="Përshëndetje! Mirë se erdhët 😊";
+ }
 
-  chatBody.innerHTML += `<div><b>Bot:</b> ${response}</div>`;
-  chatBody.scrollTop = chatBody.scrollHeight;
-
-  document.getElementById('userInput').value = "";
+ chat.innerHTML+=`<div class='bot'><b>Bot:</b> ${res}</div>`;
+ chat.scrollTop=chat.scrollHeight;
+ document.getElementById('userInput').value="";
 }
 </script>
 
